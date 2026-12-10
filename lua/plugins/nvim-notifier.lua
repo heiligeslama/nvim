@@ -1,11 +1,9 @@
 return {
-	"vigoux/notifier.nvim",
+	"folke/snacks.nvim",
 	lazy = false,
-	priority = 2000,
-	config = function()
-		require("notifier").setup()
-		vim.notify = function(...)
-			require("notifier").notify(...)
-		end
-	end,
+	priority = 1000,
+    opts = {
+        bigfile = { enabled = true },
+        notifier = { enabled = true },
+    }
 }

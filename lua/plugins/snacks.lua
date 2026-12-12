@@ -6,6 +6,7 @@ return {
     bigfile = { enabled = true },
     notifier = { enabled = true },
     picker = { enabled = true },
+    input = { enabled = true },
   },
   keys = {
     -- Top Pickers & Explorer

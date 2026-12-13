@@ -22,3 +22,4 @@ vim.o.laststatus = 3
 vim.o.ignorecase = true
 vim.o.smartcase = true
 vim.o.signcolumn = "yes"
+vim.o.completeopt = { "menuone", "noinsert", "preview" }

@@ -17,7 +17,18 @@ return {
                 "go",
                 "gomod",
                 "gosum",
-                "gowork"
+                "gowork",
+                "css",
+                "html",
+                "javascript",
+                "latex",
+                "norg",
+                "scss",
+                "svelte",
+                "tsx",
+                "typst",
+                "vue",
+                "regex"
             }
             require("nvim-treesitter").install(pattern)
             vim.api.nvim_create_autocmd('FileType', {

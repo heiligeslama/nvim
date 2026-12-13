@@ -1,10 +1,5 @@
-return {
-	"lukas-reineke/indent-blankline.nvim",
-	main = "ibl",
-	opts = {},
-	config = function()
-		require("ibl").setup({
-			indent = { char = "¦" },
-		})
-	end,
-}
+vim.pack.add({
+  { src = 'https://github.com/nvim-mini/mini.indentscope', version = 'stable' },
+})
+
+require('mini.indentscope').setup()

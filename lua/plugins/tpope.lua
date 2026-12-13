@@ -1,1 +1,3 @@
-return { { "tpope/vim-unimpaired" }, { "tpope/vim-fugitive" } }
+vim.pack.add({
+    'https://github.com/tpope/vim-unimpaired'
+})

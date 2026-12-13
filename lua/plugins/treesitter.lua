@@ -40,3 +40,11 @@ vim.api.nvim_create_autocmd('FileType', {
         vim.treesitter.start()
     end,
 })
+
+vim.api.nvim_create_autocmd('PackChanged', {
+    pattern = '*',
+    callback = function()
+        vim.cmd.TSUpdate()
+    end,
+    desc = 'Update treesitter'
+})

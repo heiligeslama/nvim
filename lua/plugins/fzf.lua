@@ -1,8 +1,6 @@
-local init_call = "./install --all"
-local cd = "cd "
+local init_call = { "./install", "--all" }
 if vim.fn.has("win32") == 1 then
-    init_call = "pwsh install.ps1"
-    cd = "cd /D"
+    init_call = { "pwsh", "install.ps1" }
 end
 
 vim.pack.add({
@@ -10,7 +8,15 @@ vim.pack.add({
     load = function(ev)
         local ok, _, _ = os.execute('which fzf')
         if ok ~= 0 then
-            os.execute(cd .. ev.path .. ' && ' .. init_call)
+            vim.system(init_call, { cwd = ev.path })
         end
     end
+})
+
+vim.api.nvim_create_autocmd('PackChanged', {
+    pattern = '*',
+    callback = function(ev)
+        vim.system(init_call, { cwd = ev.data.path })
+    end,
+    desc = 'Update fzf'
 })

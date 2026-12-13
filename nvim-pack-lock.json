@@ -1,7 +1,7 @@
 {
   "plugins": {
     "fzf": {
-      "rev": "6307f4dd36e7dcc942df3e51749c198259a2c9c7",
+      "rev": "9fe00e0d787d792deabfc246bb9b8a6aa94f8c04",
       "src": "https://github.com/junegunn/fzf"
     },
     "mini.clue": {
@@ -64,7 +64,7 @@
       "src": "https://github.com/rose-pine/neovim"
     },
     "nvim-lspconfig": {
-      "rev": "679e0746bcc04d523235fe5c3af5a11bd5edf75d",
+      "rev": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
@@ -76,7 +76,7 @@
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-context"
     },
     "oil.nvim": {
-      "rev": "a4f13bead0adbae0744ed8b9920144c9852e8a0f",
+      "rev": "4111fbea7a68b1f64527f3e531f78be895b286ee",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "undotree": {

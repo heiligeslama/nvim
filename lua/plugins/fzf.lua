@@ -16,7 +16,10 @@ vim.pack.add({
 vim.api.nvim_create_autocmd('PackChanged', {
     pattern = '*',
     callback = function(ev)
-        vim.system(init_call, { cwd = ev.data.path })
+        print(ev.data.spec.name, ev.data.kind)
+        if ev.data.spec.name == "fzf" then
+            vim.system(init_call, { cwd = ev.data.path })
+        end
     end,
     desc = 'Update fzf'
 })

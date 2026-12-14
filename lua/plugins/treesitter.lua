@@ -30,7 +30,7 @@ local pattern = {
     "regex"
 }
 
-require('nvim-treesitter').setup ()
+require('nvim-treesitter').setup()
 require("nvim-treesitter").install(pattern)
 
 vim.api.nvim_create_autocmd('FileType', {
@@ -43,8 +43,10 @@ vim.api.nvim_create_autocmd('FileType', {
 
 vim.api.nvim_create_autocmd('PackChanged', {
     pattern = '*',
-    callback = function()
-        vim.cmd.TSUpdate()
+    callback = function(ev)
+        if ev.data.spec.name == "nvim-treesitter" then
+            vim.cmd.TSUpdate()
+        end
     end,
     desc = 'Update treesitter'
 })

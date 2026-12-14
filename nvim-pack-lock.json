@@ -1,7 +1,7 @@
 {
   "plugins": {
     "fzf": {
-      "rev": "9fe00e0d787d792deabfc246bb9b8a6aa94f8c04",
+      "rev": "dde46efed9c42052c454300102f88f9e9c0455bb",
       "src": "https://github.com/junegunn/fzf"
     },
     "mini.clue": {

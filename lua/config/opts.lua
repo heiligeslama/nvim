@@ -23,5 +23,6 @@ vim.o.ignorecase = true
 vim.o.smartcase = true
 vim.o.signcolumn = "yes"
 vim.o.completeopt = { "menuone", "noinsert", "popup" }
+vim.o.winborder = "rounded"
 
 vim.filetype.add({ extension = { pl = "prolog", plt = "prolog" } })

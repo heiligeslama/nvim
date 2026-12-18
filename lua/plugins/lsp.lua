@@ -3,13 +3,12 @@ vim.pack.add({
     { src = 'https://github.com/neovim/nvim-lspconfig' },
 })
 
-require('mini.completion').setup()
-
 vim.lsp.enable({
     'lua_ls',
     'ruff',
     'gopls',
     'rust_analyzer',
+    'clangd',
     'nil_ls'
 })
 
@@ -24,3 +23,5 @@ vim.lsp.config('lua_ls', {
         },
     },
 })
+
+require('mini.completion').setup()

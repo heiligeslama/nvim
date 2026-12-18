@@ -1,7 +1,7 @@
 {
   "plugins": {
     "fzf": {
-      "rev": "d6d20a38bdd8df3befc8a24fcdbf45b7b60083dd",
+      "rev": "5d312265f353812de3ae41fb04477c11cca380ca",
       "src": "https://github.com/junegunn/fzf"
     },
     "mini.clue": {
@@ -68,7 +68,7 @@
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "56b638318d46d81cc71976dc88fee8ebeb4a80f0",
+      "rev": "cf3323f97ec0e5ec5d9b7d363417df12e82ce5d0",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-context": {

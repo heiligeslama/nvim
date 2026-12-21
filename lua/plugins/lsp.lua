@@ -1,6 +1,6 @@
 vim.pack.add({
-    { src = 'https://github.com/nvim-mini/mini.completion', version = 'stable' },
     { src = 'https://github.com/neovim/nvim-lspconfig' },
+    { src = 'https://github.com/nvim-mini/mini.completion', version = 'stable' },
 })
 
 vim.lsp.enable({
@@ -15,7 +15,11 @@ vim.lsp.enable({
 vim.lsp.config('lua_ls', {
     settings = {
         Lua = {
+            runtime = {
+                version = 'LuaJIT',
+            },
             workspace = {
+                preloadFileSize = 10000,
                 library = {
                     vim.env.VIMRUNTIME,
                 },
@@ -24,4 +28,6 @@ vim.lsp.config('lua_ls', {
     },
 })
 
-require('mini.completion').setup()
+require('mini.completion').setup({
+    fallback_action = '<C-x><C-f>'
+})

@@ -1,3 +1,8 @@
-vim.pack.add({ 'https://github.com/rose-pine/neovim' })
+vim.pack.add({
+    {
+        src = 'https://github.com/rose-pine/neovim',
+        name = 'rose-pine',
+    }
+})
 
 vim.cmd.colorscheme("rose-pine")
